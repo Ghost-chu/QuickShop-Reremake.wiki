@@ -10,3 +10,22 @@ Right-click the sign on the chest and a chat-ui for Control Panel will open for 
 # Advanced
 Shop Staffs and more features usually made by command system, execute command `/qs help` to check the commands.  
 *The commands will hide if you didn't have permission to use*.
+
+# Buying and Selling
+1. Find a shop
+2. Hit / Left click the shop
+3. Enter the amount you wish to trade in chat
+![](http://i.imgur.com/TFXmb3i.png)
+
+# Use Staff feature for your shop:
+Staff can help you manage your shop in game, they can open your chest, set price, toggle selling and buying.
+But staff can't remove your shop, get money from your shop trades.
+
+## Add staff:
+/qs staff add <Player>
+## Remove staff:
+/qs staff del <Player>
+## Remove all staffs:
+/qs staff clear
+## Look all staffs for shop:
+/qs staff list
