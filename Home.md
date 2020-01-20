@@ -11,7 +11,7 @@ There is home page, the wiki still work in progress!
 6. [Open a new issue](https://github.com/Ghost-chu/QuickShop-Reremake/issues/new?assignees=&labels=wiki&template=wiki_contribute.md&title=%5BContribute+WIKI%5D) to submit your request want waiting our merge.
 
 # Add QuickShop to your project
-````
+````XML
  <repositories>
         <repository>
             <id>Ghost_chu</id>
