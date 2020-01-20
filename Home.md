@@ -9,3 +9,21 @@ There is home page, the wiki still work in progress!
 4. Create commit `git commit -m <content>`.
 5. Create a new repository and push them.
 6. [Open a new issue](https://github.com/Ghost-chu/QuickShop-Reremake/issues/new?assignees=&labels=wiki&template=wiki_contribute.md&title=%5BContribute+WIKI%5D) to submit your request want waiting our merge.
+
+# Add QuickShop to your project
+````
+ <repositories>
+        <repository>
+            <id>Ghost_chu</id>
+            <url>https://raw.githubusercontent.com/Ghost-chu/maven-repo/master</url>
+        </repository>
+ </repositories>
+    <dependencies>
+        <dependency>
+            <groupId>org.maxgamer</groupId>
+            <artifactId>QuickShop</artifactId>
+            <version>{VERSION}</version>
+        </dependency>
+    </dependencies>
+```
+Current latest version: ![Latest version](https://img.shields.io/github/v/release/Ghost-chu/QuickShop-Reremake)
