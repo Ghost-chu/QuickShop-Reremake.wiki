@@ -25,5 +25,5 @@ There is home page, the wiki still work in progress!
             <version>{VERSION}</version>
         </dependency>
     </dependencies>
-```
+````
 Current latest version: ![Latest version](https://img.shields.io/github/v/release/Ghost-chu/QuickShop-Reremake)
