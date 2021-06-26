@@ -2,7 +2,7 @@
 1. Download the latest QuickShop build from [here](https://ci.codemc.io/job/Ghost-chu/job/QuickShop-Reremake/).
 2. Paste it into your `plugins` folder.
 3. Fully stop & start your server, and allow the default configuration to be generated.
-4. Read the `example-configuration.yml` to understand how QS works. **Don't direct edit the `example-configuration.yml`! It will reset everytime the plugin loads!**
+4. Read the `example-configuration.yml` to understand how QS works. **Don't directly edit the `example-configuration.yml`! It will reset every time the plugin loads!**
 5. Open the `config.yml` file and configure the plugin to your liking.
 6. After you have finished configuring the plugin, execute `/qs reload` to let QuickShop reload. (Some features may require a full server restart!)
 
