@@ -23,7 +23,7 @@ QuickShop won't help you backup anything, you must do it by yourself.
 ## Here we go
 
 1. Shut down your server, backup everything.
-2. Delete the old QuickShop jar and put the new one.
+2. Delete the old QuickShop jar and put the new one (optional to install [NBT API](https://www.spigotmc.org/resources/7939) and [ProtocolLib](https://www.spigotmc.org/resources/1997)).
 3. Delete `config.yml` if possible (or you can still keep it, but we don't recommend it).
 4. Startup your server, waiting for data upgrading (this may take a while).
 5. Shut down your server, re-configure the configuration with the new configuration file.
