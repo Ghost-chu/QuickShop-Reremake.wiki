@@ -10,7 +10,7 @@ Open `config.yml` and search `game-language`, then change it to what language yo
 #This language will used by Item Name, Enchantment Name,
 #and Potion Effect Name or the text on the shop info sign (nbtapi not installed) and other them related position.
 #Use default will use your system language.
-game-language: <YOUR LOCALE CODE>
+game-language: YOUR LOCALE CODE HERE
 ```
 
 ## Force static language
@@ -24,7 +24,7 @@ Search `enabled-languages` and modify it.
 #The language files will automatically update thorough Crowdin OTA system.
 #If you want custom the language file, use language override system.
 enabled-languages: 
-- YOUR LOCALE CODE
+- YOUR LOCALE CODE HERE
 ```
 
 ## Make it work
