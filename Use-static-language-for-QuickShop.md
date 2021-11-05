@@ -13,7 +13,7 @@ Open `config.yml` and search `game-language`, then change it to what language yo
 game-language: <YOUR LOCALE CODE>
 ```
 
-## Enable the one locale only
+## Force static language
 
 Search `enabled-languages` and modify it.
 
