@@ -32,6 +32,9 @@ Translation support [MineDown Syntax](https://github.com/Phoenix616/MineDown#syn
 
 Save and execute command `/qs reload` to make it works.
 
+## Updating
+
+The override file won't automatically update, you must do it by yourself once our translation have new update.
 
 ## DEBUG: How I can know which locale code that Minecraft using?
 
