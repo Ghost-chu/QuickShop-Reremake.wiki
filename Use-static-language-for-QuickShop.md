@@ -30,3 +30,7 @@ enabled-languages:
 ## Make it work
 
 Execute command `/qs reload` and it should works now.
+
+## Updating
+
+The override file won't automatically update, you must do it by yourself once our translation have new update.
